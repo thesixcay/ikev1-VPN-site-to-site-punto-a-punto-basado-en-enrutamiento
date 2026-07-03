@@ -1,4 +1,4 @@
-# VPN Site-to-Site IKEv1 Route-Based (VTI)
+# VPN Site-to-Site IKEv1 basado en politicas
 
 ## Descripción
 
